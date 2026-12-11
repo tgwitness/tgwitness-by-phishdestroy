@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://tgwitness.github.io/tgwitness-by-phishdestroy/sitemap.xml
